@@ -1,4 +1,5 @@
-EViews Add-in Performs Wooldridge robust test for serial correlation in panel data
+EViews Add-in Performs Wooldridge robust test for serial correlation in panel data models
+
 Version: 1.0
 Author: Hoang Ba Manh
 Date: 29-Dec-2026
